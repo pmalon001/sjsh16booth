@@ -14,8 +14,8 @@ if page == "난수 생성기":
     st.title("LCG 의사난수 생성기")
 
     seed = st.number_input("시드(seed)", value=1)
-    a = st.number_input("a", value=5)
-    b = st.number_input("b", value=9)
+    a = st.number_input("a", value=3)
+    b = st.number_input("b", value=1)
     m = st.number_input("m", value=100)
 
     if st.button("난수 생성"):
